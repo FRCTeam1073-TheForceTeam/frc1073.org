@@ -74,6 +74,9 @@ Auto-generated events: Updated nightly by GitHub Actions workflow (`.github/work
 - **FLL Prep!** — Thursday, December 10, 2026; 6:30 PM to 9:00 PM
 - **FLL Prep!** — Friday, December 11, 2026; 6:30 PM to 9:00 PM
 - **Systemcore Workshop - SW** — Sunday, December 13, 2026; 9:00 AM to 12:00 PM — *20 Harvard Rd building d, Littleton, MA 01460, USA*
+- **EM&SW Meetings: CAD Training & Vision Development** — Tuesday, December 15, 2026; 6:30 PM to 9:00 PM
+- **Pre-Leads Meeting** — Wednesday, December 16, 2026; 6:00 PM to 6:30 PM
+- **All Hands Meeting** — Wednesday, December 16, 2026; 6:00 PM to 9:00 PM — *Hollis Brookline Middle School, 25 Main St, Hollis, NH 03049,*
 <!-- end auto-generated events -->
 
 For a full list and last-minute changes [see the full calendar](/calendar/).
