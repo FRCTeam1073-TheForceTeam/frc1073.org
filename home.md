@@ -66,7 +66,6 @@ Auto-generated events: Updated nightly by GitHub Actions workflow (`.github/work
 
 ### Upcoming Meetings
 
-- **FLL Prep!** — Monday, December 7, 2026; 6:30 PM to 9:00 PM
 - **EM&SW Meetings: CAD Training & Vision Development** — Tuesday, December 8, 2026; 6:30 PM to 9:00 PM
 - **FLL Prep!** — Tuesday, December 8, 2026; 6:30 PM to 9:00 PM
 - **Pre-Leads Meeting** — Wednesday, December 9, 2026; 6:00 PM to 6:30 PM
