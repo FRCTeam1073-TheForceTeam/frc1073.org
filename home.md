@@ -58,15 +58,13 @@ Auto-generated events: Updated nightly by GitHub Actions workflow (`.github/work
 - **NE DCMP** — Wednesday, April 14, 2027 – Saturday, April 17, 2027
 - **FIRST World Championship** — Wednesday, April 28, 2027 – Saturday, May 1, 2027
 
-### Next 3 Events
+### Next 2 Events
 
-- **FLL Finale Event** — Saturday, December 12, 2026; 7:00 AM to 4:00 PM
 - **FRC Kickoff!** — Saturday, January 9, 2027
 - **Field Build Weekend** — Saturday, January 16, 2027
 
 ### Upcoming Meetings
 
-- **FLL Prep!** — Friday, December 11, 2026; 6:30 PM to 9:00 PM
 - **Systemcore Workshop - SW** — Sunday, December 13, 2026; 9:00 AM to 12:00 PM — *20 Harvard Rd building d, Littleton, MA 01460, USA*
 - **EM&SW Meetings: CAD Training & Vision Development** — Tuesday, December 15, 2026; 6:30 PM to 9:00 PM
 - **Pre-Leads Meeting** — Wednesday, December 16, 2026; 6:00 PM to 6:30 PM
